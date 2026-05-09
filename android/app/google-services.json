@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "39161010728",
+    "project_id": "heraid",
+    "storage_bucket": "heraid.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:39161010728:android:e48b125bba1a8d1562b31d",
+        "android_client_info": {
+          "package_name": "com.example.women_support_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSjHr9kigQ6AWwBI4Rtfr1I5ssz5HItxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

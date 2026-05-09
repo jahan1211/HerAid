@@ -1,0 +1,810 @@
+﻿ : _literacyLevel == 3 ? 
+ ? kRose : p == 
+ ? kRose : type == 
+ ? kSage : kGold;
+                          return Container(
+                            margin: const EdgeInsets.only(bottom: 8),
+                            padding: const EdgeInsets.all(12),
+                            decoration: BoxDecoration(color: kWhite, borderRadius: BorderRadius.circular(12),
+                                boxShadow: [BoxShadow(color: kPlum.withOpacity(0.05), blurRadius: 6, offset: const Offset(0, 2))]),
+                            child: Row(children: [
+                              Container(width: 8, height: 8, decoration: BoxDecoration(color: c, shape: BoxShape.circle)),
+                              const SizedBox(width: 10),
+                              Expanded(child: Text(
+ ? kSage : kGold;
+    return Container(
+      margin: const EdgeInsets.only(bottom: 12),
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(color: kWhite, borderRadius: BorderRadius.circular(16),
+          boxShadow: [BoxShadow(color: kPlum.withOpacity(0.04), blurRadius: 6, offset: const Offset(0, 2))]),
+      child: Row(children: [
+        Container(width: 50, height: 50,
+            decoration: BoxDecoration(color: thumbBg, borderRadius: BorderRadius.circular(14)),
+            child: Icon(icon, color: iconColor, size: 24)),
+        const SizedBox(width: 14),
+        Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(titleEn, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: kInk)),
+          Text(titleUr, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: kPlumMid)),
+          const SizedBox(height: 6),
+          Row(children: [
+            const Icon(Icons.access_time, size: 10, color: kMuted),
+            const SizedBox(width: 4),
+            Text(sub.split(
+$_url?key=$_apiKey
+$systemPrompt\n\n???? ?? ????: $userMessage
+),
+                              Container(
+                                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                                decoration: BoxDecoration(color: isFertile ? kRose : const Color(0xFF6A9CC7), borderRadius: BorderRadius.circular(20)),
+                                child: Text(isFertile ? 
+),
+                  const SizedBox(height: 14),
+                ],
+                _passField(),
+                if (_error.isNotEmpty) ...[
+                  const SizedBox(height: 10),
+                  Container(
+                    padding: const EdgeInsets.all(10),
+                    decoration: BoxDecoration(color: kRosePale, borderRadius: BorderRadius.circular(10), border: Border.all(color: kRose)),
+                    child: Row(children: [
+                      const Icon(Icons.error_outline, color: kRose, size: 16),
+                      const SizedBox(width: 8),
+                      Expanded(child: Text(_error, style: const TextStyle(color: kRose, fontSize: 12))),
+                    ]),
+                  ),
+                ],
+                const SizedBox(height: 22),
+                GestureDetector(
+                  onTap: _loading ? null : (isRegister ? _register : _login),
+                  child: Container(
+                    width: double.infinity,
+                    padding: const EdgeInsets.symmetric(vertical: 15),
+                    decoration: BoxDecoration(
+                      gradient: LinearGradient(colors: _loading ? [kMuted, kMuted] : [kRose, kPlumMid]),
+                      borderRadius: BorderRadius.circular(14),
+                    ),
+                    child: _loading
+                        ? const Center(child: SizedBox(width: 22, height: 22, child: CircularProgressIndicator(color: kWhite, strokeWidth: 2)))
+                        : Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                            const Icon(Icons.check_circle_outline, color: kWhite, size: 18),
+                            const SizedBox(width: 8),
+                            Text(isRegister ? 
+),
+          ])),
+        ],
+      ),
+    );
+  }
+  Widget _gridStat(IconData icon, Color c, String val, String label) => Expanded(child: Container(padding: const EdgeInsets.all(16), decoration: BoxDecoration(color: kWhite, borderRadius: BorderRadius.circular(16), boxShadow: [BoxShadow(color: kPlum.withOpacity(0.04), blurRadius: 10, offset: const Offset(0, 4))]), child: Column(children: [Icon(icon, color: c, size: 28), const SizedBox(height: 12), Text(val, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: kInk)), Text(label, style: const TextStyle(fontSize: 10, color: kMuted))])));
+  Widget _badgeItem(IconData icon, Color c, String label, bool earned) => Column(children: [Container(width: 60, height: 60, decoration: BoxDecoration(color: earned ? kWhite : const Color(0xFFE8D9E0), borderRadius: BorderRadius.circular(16), border: Border.all(color: earned ? c.withOpacity(0.3) : Colors.transparent)), child: Icon(icon, color: earned ? c : kMuted.withOpacity(0.3), size: 30)), const SizedBox(height: 8), Text(label, style: TextStyle(fontSize: 10, fontWeight: FontWeight.w700, color: earned ? kInk : kMuted), textAlign: TextAlign.center)]);
+  Widget _taskItem(String t, String sub, String score) => Container(margin: const EdgeInsets.only(bottom: 12), padding: const EdgeInsets.all(16), decoration: BoxDecoration(color: kWhite, borderRadius: BorderRadius.circular(16)), child: Row(children: [const Icon(Icons.check_circle, color: kSage, size: 20), const SizedBox(width: 16), Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(t, style: const TextStyle(fontWeight: FontWeight.w800, color: kInk)), Text(sub, style: const TextStyle(fontSize: 11, color: kMuted))])), Container(padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4), decoration: BoxDecoration(color: kRosePale, borderRadius: BorderRadius.circular(8)), child: Text(score, style: const TextStyle(color: kRose, fontSize: 10, fontWeight: FontWeight.w900))) ]));
+}
+
+class PrivacyScreen extends StatelessWidget {
+  const PrivacyScreen({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: kCream,
+      appBar: AppBar(backgroundColor: kWhite, elevation: 0, leading: IconButton(icon: const Icon(Icons.arrow_back, color: kInk), onPressed: () => Navigator.pop(context)), title: const Text(
+),
+          ],
+        )),
+      ]),
+    );
+  }
+
+  Widget _chapterRow(bool done, String title, String time, {bool isPlaying = false}) {
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 20),
+      child: Row(children: [
+        Container(
+          width: 28, height: 28,
+          decoration: BoxDecoration(color: isPlaying ? kRosePale : (done ? const Color(0xFFE4F0E8) : const Color(0xFFF5F0F3)), shape: BoxShape.circle),
+          child: Icon(isPlaying ? Icons.play_arrow_rounded : (done ? Icons.check : Icons.lock_outline), size: 16, color: isPlaying ? kRose : (done ? kSage : kMuted)),
+        ),
+        const SizedBox(width: 16),
+        Expanded(child: Text(title, style: TextStyle(fontSize: 13, fontWeight: isPlaying ? FontWeight.w800 : FontWeight.w600, color: isPlaying ? kRose : kInk))),
+        Text(time, style: const TextStyle(fontSize: 11, color: kMuted)),
+      ]),
+    );
+  }
+}
+
+class AudioLessonScreen extends StatelessWidget {
+  final String titleEn, titleUr;
+  const AudioLessonScreen({super.key, required this.titleEn, required this.titleUr});
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: kCream,
+      body: Column(children: [
+        Container(
+          width: double.infinity, padding: const EdgeInsets.fromLTRB(16, 48, 16, 30),
+          decoration: const BoxDecoration(color: Color(0xFF2D7A50), borderRadius: BorderRadius.only(bottomLeft: Radius.circular(30), bottomRight: Radius.circular(30))),
+          child: Column(children: [
+            Row(children: [
+              IconButton(icon: const Icon(Icons.arrow_back, color: kWhite), onPressed: () => Navigator.pop(context)),
+            ]),
+            const SizedBox(height: 10),
+            Container(width: 80, height: 80, decoration: const BoxDecoration(color: kRosePale, shape: BoxShape.circle), child: const Icon(Icons.psychology, color: kRose, size: 50)),
+            const SizedBox(height: 20),
+            Text(titleEn, style: const TextStyle(color: kWhite, fontSize: 20, fontWeight: FontWeight.w900), textAlign: TextAlign.center),
+            const SizedBox(height: 6),
+            Text(titleUr, style: const TextStyle(color: Color(0x99FFFFFF), fontSize: 13), textAlign: TextAlign.center),
+            const SizedBox(height: 30),
+            Row(mainAxisAlignment: MainAxisAlignment.center, children: List.generate(20, (i) {
+              double h = [10.0, 15.0, 25.0, 15.0, 30.0, 40.0, 20.0, 10.0, 35.0, 45.0, 25.0, 15.0, 10.0, 20.0, 30.0, 15.0, 10.0, 5.0, 10.0, 15.0][i];
+              return Container(width: 6, height: h, margin: const EdgeInsets.symmetric(horizontal: 2), decoration: BoxDecoration(color: i < 8 ? kRose : kWhite.withOpacity(0.3), borderRadius: BorderRadius.circular(4)));
+            })),
+            const SizedBox(height: 14), 
+            const Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
+              Text(
+).get();
+      String name = snap.value?.toString() ?? 
+).limitToLast(5).onValue,
+                    builder: (context, snapshot) {
+                      if (!snapshot.hasData || snapshot.data?.snapshot.value == null) {
+                        return const Center(child: Padding(padding: EdgeInsets.all(20), child: CircularProgressIndicator(color: kRose)));
+                      }
+                      final Map data = snapshot.data!.snapshot.value as Map;
+                      var records = data.entries.map((e) => e.value as Map).toList();
+                      records.sort((a, b) => (b[
+).onValue,
+              builder: (context, snapshot) {
+                if (!snapshot.hasData || snapshot.data?.snapshot.value == null) {
+                  return const Center(child: CircularProgressIndicator(color: kRose));
+                }
+                final Map data = snapshot.data!.snapshot.value as Map;
+                final items = data.values.toList();
+                
+                return ListView(
+                  padding: const EdgeInsets.only(bottom: 20),
+                  children: [
+                    const Padding(
+                      padding: EdgeInsets.fromLTRB(16, 16, 16, 8),
+                      child: Text(
+, _health, (v) => setState(() => _health = v), color: kRose),
+                ]),
+              ],
+            ),
+          ),
+          SafeArea(
+            child: GestureDetector(
+              onTap: _isSaving ? null : _saveRecord,
+              child: Container(
+                margin: const EdgeInsets.all(20),
+                padding: const EdgeInsets.symmetric(vertical: 16),
+                decoration: BoxDecoration(color: const Color(0xFF2D7A50), borderRadius: BorderRadius.circular(12)),
+                child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                  if (_isSaving) const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(color: kWhite, strokeWidth: 2)) else const Icon(Icons.save, color: kWhite, size: 20),
+                  const SizedBox(width: 10),
+                  const Text(
+, _slow, (v) => setState(()=>_slow=v)),
+        ],
+      ),
+    );
+  }
+  Widget _langBox(int idx, String flag, String en, String ur) {
+    bool sel = _lang == idx;
+    return GestureDetector(
+      onTap: () => setState(()=>_lang=idx),
+      child: Container(
+        margin: const EdgeInsets.only(bottom: 12), padding: const EdgeInsets.all(16),
+        decoration: BoxDecoration(color: kWhite, border: Border.all(color: sel ? kRose : const Color(0xFFE8D9E0), width: 2), borderRadius: BorderRadius.circular(16)),
+        child: Row(children: [
+          Container(width: 40, height: 40, decoration: BoxDecoration(color: kCream, borderRadius: BorderRadius.circular(8)), child: Center(child: Text(flag, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)))),
+          const SizedBox(width: 16),
+          Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(en, style: const TextStyle(fontWeight: FontWeight.w800, color: kInk)),
+            Text(ur, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: kPlumMid)),
+          ])),
+          if (sel) const Icon(Icons.check_circle, color: kRose, size: 24) else const Icon(Icons.circle_outlined, color: kMuted, size: 24),
+        ]),
+      ),
+    );
+  }
+  Widget _prefBox(IconData icon, String title, String sub, bool val, Function(bool) onChanged) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 12), padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(color: kWhite, borderRadius: BorderRadius.circular(16)),
+      child: Row(children: [
+        Icon(icon, color: kPlumMid, size: 24),
+        const SizedBox(width: 16),
+        Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(title, style: const TextStyle(fontWeight: FontWeight.w800, color: kInk)), Text(sub, style: const TextStyle(fontSize: 11, color: kMuted))])),
+        Switch(value: val, onChanged: onChanged, activeColor: kWhite, activeTrackColor: kSage),
+      ]),
+    );
+  }
+}
+
+class MyProgressScreen extends StatelessWidget {
+  const MyProgressScreen({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: kCream,
+      appBar: AppBar(backgroundColor: kPlum, elevation: 0, leading: IconButton(icon: const Icon(Icons.arrow_back, color: kWhite), onPressed: () => Navigator.pop(context))),
+      body: ListView(
+        padding: const EdgeInsets.only(bottom: 40),
+        children: [
+          Container(
+            padding: const EdgeInsets.fromLTRB(24, 10, 24, 30),
+            decoration: const BoxDecoration(color: kPlum, borderRadius: BorderRadius.only(bottomLeft: Radius.circular(32), bottomRight: Radius.circular(32))),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              const Text(
+, style: const TextStyle(color: kWhite, fontSize: 15, fontWeight: FontWeight.w900)),
+                  const SizedBox(width: 8),
+                  const Icon(Icons.arrow_forward_rounded, color: kWhite, size: 18),
+                ]),
+              ),
+            )),
+          ]),
+        ),
+      ]),
+    );
+  }
+
+  Widget _option(int idx, String letter, String en, String ur, {required bool isCorrect}) {
+    bool sel = _selectedOption == idx;
+    Color border = const Color(0xFFE8D9E0);
+    Color bg = kWhite;
+    Widget? icon;
+
+    if (_answered) {
+      if (isCorrect) { border = kSage; bg = kSage.withOpacity(0.05); icon = Container(padding: const EdgeInsets.all(2), decoration: const BoxDecoration(color: kSage, shape: BoxShape.rectangle), child: const Icon(Icons.check, color: kWhite, size: 12)); }
+      else if (sel && !isCorrect) { border = kRose; bg = kRosePale; icon = Container(padding: const EdgeInsets.all(2), decoration: const BoxDecoration(color: kRose, shape: BoxShape.rectangle), child: const Icon(Icons.close, color: kWhite, size: 12)); }
+    } else {
+      if (sel) { border = kRose; bg = kRosePale; }
+    }
+
+    return GestureDetector(
+      onTap: () { if (!_answered) setState(() => _selectedOption = idx); },
+      child: Container(
+        margin: const EdgeInsets.only(bottom: 12), padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+        decoration: BoxDecoration(color: bg, border: Border.all(color: border, width: 2), borderRadius: BorderRadius.circular(16)),
+        child: Row(children: [
+          Container(width: 32, height: 32, decoration: BoxDecoration(color: sel && !_answered ? kRose : const Color(0xFFF5F0F3), shape: BoxShape.circle), child: Center(child: Text(letter, style: TextStyle(color: sel && !_answered ? kWhite : kMuted, fontWeight: FontWeight.w800)))),
+          const SizedBox(width: 16),
+          Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(en, style: TextStyle(fontSize: 14, fontWeight: sel ? FontWeight.w800 : FontWeight.w600, color: kInk)),
+            Text(ur, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: kPlumMid)),
+          ])),
+          if (icon != null) icon,
+        ]),
+      ),
+    );
+  }
+}
+
+class QuizCompletionScreen extends StatelessWidget {
+  const QuizCompletionScreen({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: const Color(0xFF2E1A29),
+      appBar: AppBar(backgroundColor: Colors.transparent, elevation: 0, leading: IconButton(icon: const Icon(Icons.close, color: kWhite), onPressed: () => Navigator.of(context).popUntil((route) => route.isFirst))),
+      body: SafeArea(child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.center, children: [
+          const SizedBox(height: 20),
+          const Icon(Icons.emoji_events, color: kGold, size: 100),
+          const SizedBox(height: 20),
+          const Text(
+, style: const TextStyle(fontSize: 8, fontWeight: FontWeight.w800, color: kRose)),
+          ],
+        )),
+      ]),
+    );
+  }
+}
+
+class ArticleDetailScreen extends StatelessWidget {
+  final String titleEn, titleUr, content;
+  final Color iconColor, bg;
+  final IconData icon;
+  final String? imageAsset;
+  final String categoryBadge;
+  final bool hasAudio;
+  final String? stepImages;
+
+  const ArticleDetailScreen({super.key, required this.titleEn, required this.titleUr, required this.content, required this.iconColor, required this.bg, required this.icon, this.imageAsset, this.categoryBadge = 
+, style: TextStyle(color: Color(0x80FFFFFF), fontSize: 11, letterSpacing: 2)),
+                const SizedBox(height: 36),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: List.generate(_langs.length, (i) {
+                    bool sel = _lang == i;
+                    return GestureDetector(
+                      onTap: () => setState(() => _lang = i),
+                      child: Container(
+                        margin: const EdgeInsets.symmetric(horizontal: 5),
+                        padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 9),
+                        decoration: BoxDecoration(
+                          color: sel ? kRose : kWhite.withOpacity(0.1),
+                          border: Border.all(color: sel ? kRose : kWhite.withOpacity(0.25)),
+                          borderRadius: BorderRadius.circular(22),
+                        ),
+                        child: Text(_langs[i], style: TextStyle(color: sel ? kWhite : kWhite.withOpacity(0.85), fontSize: 13, fontWeight: FontWeight.w600)),
+                      ),
+                    );
+                  }),
+                ),
+                const SizedBox(height: 30),
+                _splashBtn(icon: Icons.arrow_forward_rounded, text: 
+, style: TextStyle(color: kRose, fontSize: 10)),
+            ),
+          ]),
+        ),
+        const Divider(height: 1),
+
+        // Messages
+        Expanded(
+          child: ListView.builder(
+            controller: _scrollCtrl,
+            padding: const EdgeInsets.all(14),
+            itemCount: _messages.length + (_isTyping ? 1 : 0),
+            itemBuilder: (_, i) {
+              if (_isTyping && i == _messages.length) {
+                return const Align(
+                  alignment: Alignment.centerLeft,
+                  child: Padding(
+                    padding: EdgeInsets.only(bottom: 10),
+                    child: _TypingIndicator(),
+                  ),
+                );
+              }
+              final msg = _messages[i];
+              final isBot = msg[
+, style: TextStyle(color: kSage, fontSize: 10, fontWeight: FontWeight.w800, height: 1.1), textAlign: TextAlign.center)])),
+            const SizedBox(width: 16),
+            Expanded(child: GestureDetector(
+              onTap: _submitAnswer,
+              child: Container(
+                padding: const EdgeInsets.symmetric(vertical: 18),
+                decoration: BoxDecoration(color: _selectedOption != -1 ? kRose : kRosePale, borderRadius: BorderRadius.circular(16)),
+                child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                  Text(_answered ? (_current == 5 ? 
+, style: TextStyle(color: kWhite, fontSize: 16, fontWeight: FontWeight.w800)),
+                ]),
+              ),
+            ),
+          )
+        ],
+      ),
+    );
+  }
+
+  Widget _label(String txt) => Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(txt, style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w900, color: kPlum, letterSpacing: 0.5)));
+  Widget _inputField(TextEditingController ctrl, IconData icon, String hint) => TextField(controller: ctrl, style: const TextStyle(fontWeight: FontWeight.w700, color: kInk), decoration: InputDecoration(hintText: hint, hintStyle: const TextStyle(color: Color(0x66000000)), prefixIcon: Icon(icon, color: kSage), filled: true, fillColor: kWhite, enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: Color(0xFFE8D9E0), width: 1.5)), focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: kSage, width: 2)), contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16)));
+  Widget _chip(String label, String groupVal, Function(String) onSel, {Color? color}) {
+    bool sel = label == groupVal;
+    Color c = color ?? kRose;
+    return GestureDetector(
+      onTap: () => onSel(label),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+        decoration: BoxDecoration(color: sel ? c.withOpacity(0.1) : kWhite, borderRadius: BorderRadius.circular(20), border: Border.all(color: sel ? c : const Color(0xFFE8D9E0), width: 1.5)),
+        child: Text(label, style: TextStyle(color: sel ? c : kMuted, fontSize: 12, fontWeight: FontWeight.w800)),
+      ),
+    );
+  }
+}
+
+
+// -------------------------------------------------------
+// CYCLE TRACKER SCREEN
+// -------------------------------------------------------
+class CycleTrackerScreen extends StatefulWidget {
+  const CycleTrackerScreen({super.key});
+  @override
+  State<CycleTrackerScreen> createState() => _CycleTrackerScreenState();
+}
+
+class _CycleTrackerScreenState extends State<CycleTrackerScreen> {
+  late DateTime _selectedDate;
+  late int _length;
+
+  @override
+  void initState() {
+    super.initState();
+    _selectedDate = cycleLastPeriod.value;
+    _length = cycleLengthDays.value;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: kCream,
+      appBar: AppBar(
+        title: const Text(
+,
+                style: const TextStyle(color: kSage, fontSize: 10, fontWeight: FontWeight.w600)),
+            const Spacer(),
+            GestureDetector(
+              onTap: () => setState(() => _literacyLevel = _literacyLevel < 5 ? _literacyLevel + 1 : 1),
+              child: const Text(
+,
+        prefixIcon: const Icon(Icons.lock_outline, color: kRose, size: 20),
+        suffixIcon: IconButton(icon: Icon(_passVisible ? Icons.visibility_off : Icons.visibility, color: kMuted, size: 20),
+            onPressed: () => setState(() => _passVisible = !_passVisible)),
+        border: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide(color: Colors.grey[200]!)),
+        enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide(color: Colors.grey[200]!)),
+        focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: kRose, width: 1.5)),
+        filled: true, fillColor: const Color(0xFFFFF8FA),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
+      ),
+    ),
+  ]);
+}
+
+// -------------------------------------------------------
+// HOME
+// -------------------------------------------------------
+class HomeScreen extends StatelessWidget {
+  final String userName;
+  const HomeScreen({super.key, this.userName = 
+,
+      });
+      if (mounted) Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => HomeScreen(userName: _nameCtrl.text)));
+    } on FirebaseAuthException catch (e) {
+      setState(() => _error = e.message ?? 
+: uid ?? 
+; }),
+                  child: Text(
+                    isRegister ? 
+; }),
+      child: Container(
+        padding: const EdgeInsets.symmetric(vertical: 10),
+        decoration: BoxDecoration(color: active ? kPlum : Colors.transparent, borderRadius: BorderRadius.circular(12)),
+        child: Text(text, textAlign: TextAlign.center, style: TextStyle(color: active ? kWhite : kMuted, fontWeight: FontWeight.w700, fontSize: 11)),
+      ),
+    ),
+  );
+
+  Widget _field(TextEditingController c, IconData icon, String label, String hint, {TextInputType type = TextInputType.text}) =>
+      Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Text(label, style: TextStyle(fontSize: 12, color: Colors.grey[600], fontWeight: FontWeight.w600)),
+        const SizedBox(height: 6),
+        TextField(controller: c, keyboardType: type,
+          decoration: InputDecoration(
+            hintText: hint, prefixIcon: Icon(icon, color: kRose, size: 20),
+            border: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide(color: Colors.grey[200]!)),
+            enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide(color: Colors.grey[200]!)),
+            focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: kRose, width: 1.5)),
+            filled: true, fillColor: const Color(0xFFFFF8FA),
+            contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
+          ),
+        ),
+      ]);
+
+  Widget _passField() => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+    Text(
+;
+      if (mounted) Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => HomeScreen(userName: name)));
+    } on FirebaseAuthException catch (e) {
+      setState(() => _error = e.message ?? 
+;
+
+  @override
+  Widget build(BuildContext context) {
+    List filteredPlaces = _activeFilter == 0 
+        ? _places 
+        : _places.where((p) => p[
+? Live
+?? ?? ???? ???? ??? ?? ????? ??? ???? ??? ??????? ?? ?? ????? ?? ???? ???? ???? ?? ????? ???
+?? ?? ???? ????? ??
+?? ?? ?????? ???? ???
+?? ?? ??????? ??! ??? ????? ????\n??? ?? ?? ??????? ??? ??? ??? ?? ???? ????\n???? ??? ???? ??????! ??
+?? ????
+??? ?? ????? ???? ?? ???? ????
+??? ??? ???? ??? ???
+??? ?????
+??? ?????? ???
+??? ???????
+????
+???? ?? ????? ???? ??? ?????
+???? ???? ??
+???? ??????? ??? ?? ??????
+???? + ???????
+?????
+????? ?? ?????? ?????? ?? ????
+????? ???? ???
+????? ???? ???? � Search topics
+????? ??????? ?? ?? ???? ?????
+??????
+?????? ???? ???? ???? ?? ????? ?????? ???? ?????
+???????
+??????? ?? ????? ??? ?? ?????? ????? ??? ????
+??????? ??? ??? ???? ??????? ??????
+??????? ??? ???? ???? � Share with community
+??????? ?????? ??? ???? ??? ?????? ???? ?????
+?????????
+] ?? 
+] ?? 0xFFFDE8ED);
+                      final icon = IconData(e[
+] ?? Icons.article.codePoint, fontFamily: 
+] ?? kRose.value);
+                      final bg = Color(e[
+] ?? loc;
+                    }
+                    await FirebaseDatabase.instance.ref(
+] ?? name;
+            village = data[
+] ?? village;
+          }
+          
+          return ListView(
+            padding: const EdgeInsets.only(bottom: 40),
+            children: [
+              Container(
+                padding: const EdgeInsets.fromLTRB(20, 60, 20, 20),
+                decoration: const BoxDecoration(
+                  color: kPlum,
+                  borderRadius: BorderRadius.only(bottomLeft: Radius.circular(24), bottomRight: Radius.circular(24)),
+                ),
+                child: Column(children: [
+                   Row(children: [
+                     GestureDetector(
+                       onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const EditProfileScreen())),
+                       child: Container(width: 70, height: 70, decoration: BoxDecoration(color: kWhite.withOpacity(0.15), shape: BoxShape.circle, border: Border.all(color: kWhite.withOpacity(0.3))), child: const Icon(Icons.person, color: kWhite, size: 36))
+                     ),
+                     const SizedBox(width: 16),
+                     Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                       Text(name, style: const TextStyle(color: kWhite, fontSize: 22, fontWeight: FontWeight.w900)),
+                       Row(children: [
+                         const Icon(Icons.location_on, color: kGold, size: 12),
+                         const SizedBox(width: 4),
+                         Text(village, style: const TextStyle(color: Color(0xCCFFFFFF), fontSize: 13)),
+                       ]),
+                       const SizedBox(height: 4),
+                       Text(
+] == kGold) ? BitmapDescriptor.hueOrange : BitmapDescriptor.hueViolet
+      ),
+    )).toSet();
+
+    return Scaffold(
+      backgroundColor: kCream,
+      appBar: AppBar(
+        backgroundColor: kWhite, elevation: 1,
+        leading: IconButton(icon: const Icon(Icons.arrow_back, color: kInk), onPressed: () => Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => const HomeScreen()))),
+        title: const Text(
+] == kRose) ? BitmapDescriptor.hueRed : 
+        (p[
+] == kSage) ? BitmapDescriptor.hueGreen : 
+        (p[
+] as bool) ? 
+] as bool) ? const Color(0xFFE4F0E8) : const Color(0xFFFDE8ED), borderRadius: BorderRadius.circular(20)),
+                        child: Text((p[
+] as bool) ? kSage : kRose))),
+                  ]),
+                ])),
+                Container(padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+                    decoration: BoxDecoration(color: kRose, borderRadius: BorderRadius.circular(10)),
+                    child: const Icon(Icons.directions_rounded, color: kWhite, size: 16)),
+              ]),
+            )),
+          ]),
+        ),
+      ]),
+      bottomNavigationBar: const _BottomNav(activeIndex: 1),
+    );
+  }
+}
+
+// -------------------------------------------------------
+// -------------------------------------------------------
+// ADMIN DASHBOARD
+// -------------------------------------------------------
+class AdminDashboard extends StatefulWidget {
+  const AdminDashboard({super.key});
+  @override
+  State<AdminDashboard> createState() => _AdminDashboardState();
+}
+
+class _AdminDashboardState extends State<AdminDashboard> {
+  final _db = FirebaseDatabase.instance.ref();
+  int _userCount = 0;
+  int _recordCount = 0;
+  int _sosTotal = 0;
+  int _sosPending = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    _db.child(
+] as bool;
+              return Align(
+                alignment: isBot ? Alignment.centerLeft : Alignment.centerRight,
+                child: Container(
+                  margin: const EdgeInsets.only(bottom: 10),
+                  constraints: BoxConstraints(maxWidth: MediaQuery.of(context).size.width * 0.78),
+                  padding: const EdgeInsets.all(12),
+                  decoration: BoxDecoration(
+                    color: isBot ? kWhite : kRose,
+                    borderRadius: BorderRadius.only(
+                      topLeft: const Radius.circular(16), topRight: const Radius.circular(16),
+                      bottomLeft: Radius.circular(isBot ? 4 : 16), bottomRight: Radius.circular(isBot ? 16 : 4),
+                    ),
+                    boxShadow: [BoxShadow(color: kPlum.withOpacity(0.06), blurRadius: 6, offset: const Offset(0, 2))],
+                  ),
+                  child: Text(msg[
+] as double), 14.0));
+                  } else {
+                     mapController.animateCamera(CameraUpdate.newLatLngZoom(_center, 12.5));
+                  }
+                },
+                child: Container(
+                  margin: const EdgeInsets.only(right: 8),
+                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 7),
+                  decoration: BoxDecoration(
+                    color: sel ? kRosePale : const Color(0xFFF5F0F3),
+                    border: Border.all(color: sel ? kRose : const Color(0xFFE8D9E0)),
+                    borderRadius: BorderRadius.circular(20),
+                  ),
+                  child: Text(_filters[i], style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: sel ? kRose : kMuted)),
+                ),
+              );
+            })),
+          ),
+        ),
+        Expanded(
+          child: ListView(padding: const EdgeInsets.all(14), children: [
+            Text(
+] as IconData, color: sel ? kRose : kMuted, size: 22),
+              const SizedBox(height: 2),
+              Text(items[i][
+] as String, style: TextStyle(fontSize: 9, color: sel ? kRose : kMuted, fontWeight: sel ? FontWeight.w700 : FontWeight.normal)),
+              if (sel) Container(width: 4, height: 4, margin: const EdgeInsets.only(top: 2), decoration: const BoxDecoration(color: kRose, shape: BoxShape.circle)),
+            ]),
+          );
+        }),
+      ),
+    );
+  }
+}
+
+// -------------------------------------------------------
+// FIELD WORKER
+// -------------------------------------------------------
+class FieldWorkerScreen extends StatefulWidget {
+  const FieldWorkerScreen({super.key});
+  @override
+  State<FieldWorkerScreen> createState() => _FieldWorkerScreenState();
+}
+
+class _FieldWorkerScreenState extends State<FieldWorkerScreen> {
+  final _nameCtrl = TextEditingController();
+  final _villageCtrl = TextEditingController();
+  String _purpose = 
+] as String,
+                      style: TextStyle(fontSize: 12, color: isBot ? kInk : kWhite, height: 1.6)),
+                ),
+              );
+            },
+          ),
+        ),
+
+        // Mic button
+        Container(
+          padding: const EdgeInsets.symmetric(vertical: 8), color: const Color(0xFFF7F2F5),
+          child: Center(
+            child: Container(width: 52, height: 52,
+                decoration: BoxDecoration(color: kRose, shape: BoxShape.circle,
+                    boxShadow: [BoxShadow(color: kRose.withOpacity(0.35), blurRadius: 14, spreadRadius: 4)]),
+                child: const Icon(Icons.mic, color: kWhite, size: 24)),
+          ),
+        ),
+
+        // Input
+        Container(
+          color: kWhite, padding: const EdgeInsets.fromLTRB(12, 8, 12, 12),
+          child: Row(children: [
+            Expanded(
+              child: Container(
+                decoration: BoxDecoration(color: const Color(0xFFF7F2F5), borderRadius: BorderRadius.circular(24)),
+                child: TextField(
+                  controller: _msgCtrl,
+                  decoration: const InputDecoration(
+                    hintText: 
+] as String?, stepImages: e[
+] as String?,
+                            )));
+                          }
+                        },
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 16),
+                          child: _eduCardFull(icon, bg, color, titleEn, e[
+2 min � Voice � ????
+3 min � Video � ?????
+3 quick questions � ??????
+ACCOUNT � ??????
+Admin � ?????
+AGE � ???
+AI Chat � ?????
+AI Guide � ???????
+All � ??
+APP � ???
+Ask anything � ???? ????
+BENEFICIARY NAME � ?????? ?? ???
+Best food sources � ?????
+Broadcasting emergency alert to nearby NGOs... � ???? ????? ?? ??? ??
+Chapters � ??? :
+CHOOSE LANGUAGE � ???? ????? ????
+Cycle Day � ??
+Danger Zone � ????
+DATA CONTROLS � ???? ???????
+Data Synced � ????
+Delete My Data � ???? ???? ??? ????
+Earned Badges � ????
+Edit Profile � ??????? ????? ????
+Education � ?????
+EMERGENCY CONTACT � ?????? ???
+Emergency SOS � ????????
+Field Records � ??????
+Field Worker � ???? ????
+Find Clinic � ?????
+FULL NAME � ???? ???
+Good Morning � ?????? ?????
+HEALTH CONCERN � ??? ?? ?????
+HerAid � ???
+Hygiene tips � ?????
+Iron-rich Foods � ????? ???? ?????
+Language � ????
+Learn � ??????
+LEGAL � ??????
+Listen in Urdu � ????
+Literacy � ?????:
+LITERACY LEVEL � ?????
+Location Access � ????
+Login � ??? ??
+Login � ??? ?? ????
+Logout � ??? ???
+Map � ????
+Module Usage � ???????
+My Cycle � ???? ???
+Nearby help � ?????
+NEW � ???
+New Account � ??? ??????
+New user? Create Account � ??? ??????
+Next Period � ????
+NGO workers � ?? ???? ???
+No smartphone? SMS: 8500 � ????? ??? ?????
+OTP Login � OTP ?? ??? ??
+Phone � ??? ????
+PHONE (SMS alerts) � ???
+Please fill all fields � ???? ???? ?????
+Privacy Policy � ??????
+Recent Activity � ?????
+Recent Completions � ???? ???
+Recommended � ?????
+Record Saved! � ?????? ????? ?? ???
+Registered Users � ??????
+s Learning � ?? ?? ???",
+                    style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: kPlum, letterSpacing: 0.5)),
+                const SizedBox(height: 10),
+                _eduCard(Icons.health_and_safety_outlined, const Color(0xFFFDE8ED), kRose,
+                    
+Safe � ?????
+Saheli AI � ?????
+Search clinics, NGOs � ???? ????
+Send alert � ???? ???? ?? ?????
+Share with NGO � ???? ????
+Simple recipes � ???? ???????
+SOS Alert Delivered! Help is on the way. � ??? ????? ??? ??
+SOS Alerts � ????????
+Start � ???? ????
+Steps � ??????:
+SUPPORT � ???
+Tap to change photo � ????? ?????
+Terms of Use � ?????
+TRANSCRIPT � ???:
+VILLAGE � ????
+VILLAGE / AREA � ????
+Village / Area � ?????
+VISIT PURPOSE � ???? ?? ????
+VOICE PREFERENCES � ???? ?? ?????
+Weekly Outreach � ???? ???
+Where should you dispose of\na used menstrual pad?
+Why iron matters � ?????
+Why it matters � ???? ????? ??:
